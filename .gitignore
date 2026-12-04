@@ -1,0 +1,14 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuración de editores (VS Code)
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs y temporales
+*.log
