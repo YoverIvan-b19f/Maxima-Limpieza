@@ -11,11 +11,10 @@
 <body class="bg-light">
 
     <!-- ENCABEZADO -->
-    <header
-        class="bg-info bg-gradient text-white py-4 px-4 d-flex flex-wrap justify-content-between align-items-center gap-4 shadow-sm">
+    <header class="bg-info bg-gradient text-white py-4 px-4 d-flex flex-wrap justify-content-between align-items-center gap-4 shadow-sm">
         <div>
             <h1 class="mb-1 fw-bold">Máxima Limpieza</h1>
-            <p class="mb-0 text-dark fw-medium">Limpieza profesional de casas, departamentos y oficinas.</p>
+            <p class="mb-0 text-dark fw-medium">Protegemos lo que más quieres • Servicios integrales desde 2020.</p>
         </div>
 
         <nav>
@@ -30,183 +29,196 @@
                     <a class="nav-link badge text-bg-secondary fs-6 px-3 py-2" href="contacto.html">Contacto</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link badge text-bg-warning text-dark fs-6 px-3 py-2" href="#" data-bs-toggle="modal"
-                        data-bs-target="#modalCotizador">Cotizar</a>
+                    <a class="nav-link badge text-bg-warning text-dark fs-6 px-3 py-2" href="#" data-bs-toggle="modal" data-bs-target="#modalCotizador">Cotizar</a>
                 </li>
             </ul>
         </nav>
     </header>
 
-    <!-- CONTENIDO PRINCIPAL -->
-    <main>
-        <!-- 1. PORTADA (HERO BANNER) -->
-        <section class="position-relative bg-dark text-white">
-            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80"
-                class="w-100 object-fit-cover opacity-50" style="height: 440px;" alt="Equipo profesional de limpieza">
+    <main class="container my-5">
 
-            <div class="position-absolute top-50 start-50 translate-middle text-center container px-3">
-                <span class="badge text-bg-info text-dark mb-2 px-3 py-2">Calidad y confianza garantizada</span>
-                <h2 class="display-5 fw-bold">Tu hogar impecable sin que muevas un dedo</h2>
-                <p class="lead mb-4">Personal verificado, productos ecológicos y puntualidad en cada visita.</p>
-                <div class="d-flex justify-content-center gap-3 flex-wrap">
-                    <button type="button" class="btn btn-info btn-lg fw-bold text-dark shadow" data-bs-toggle="modal"
-                        data-bs-target="#modalCotizador">
+        <!-- 1. HERO BANNER PRINCIPAL -->
+        <section class="row align-items-center g-4 mb-5">
+            <div class="col-12 col-lg-7">
+                <span class="badge text-bg-info text-dark mb-2 px-3 py-2">Desde el año 2020 • Alta Calidad</span>
+                <h2 class="display-5 fw-bold mb-3">Protegemos lo que más quieres con soluciones integrales</h2>
+                <p class="lead text-secondary mb-4">
+                    Especialistas en limpieza integral, saneamiento ambiental y mantenimiento de infraestructuras para hogares, empresas e instituciones.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <button type="button" class="btn btn-info btn-lg fw-bold text-dark px-4 shadow-sm" data-bs-toggle="modal" data-bs-target="#modalCotizador">
                         Cotizar Ahora
                     </button>
-                    <a href="servicio.html" class="btn btn-outline-light btn-lg fw-semibold">
-                        Explorar Planes
+                    <a href="servicio.html" class="btn btn-outline-dark btn-lg px-4">
+                        Ver Servicios
                     </a>
                 </div>
             </div>
+
+            <div class="col-12 col-lg-5">
+                <div class="rounded-4 overflow-hidden shadow">
+                    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80" class="img-fluid w-100 object-fit-cover" style="height: 360px;" alt="Equipo profesional de Máxima Limpieza">
+                </div>
+            </div>
         </section>
 
-        <!-- 2. CÓMO FUNCIONA (3 PASOS SIMPLES) -->
-        <section class="container my-5 py-3">
+        <!-- 2. QUIÉNES SOMOS, MISIÓN Y VISIÓN -->
+        <section class="my-5 py-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 mb-4 bg-white">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-lg-4 text-center text-lg-start border-lg-end">
+                        <span class="badge text-bg-dark px-3 py-2 mb-2">Nuestra Empresa</span>
+                        <h3 class="display-6 fw-bold mb-0">¿Quiénes Somos?</h3>
+                    </div>
+                    <div class="col-12 col-lg-8">
+                        <p class="lead text-dark mb-2">
+                            En <strong>Máxima Limpieza</strong> somos especialistas en <em>Facilities Management</em> y <em>Facilities Services</em>, ofreciendo soluciones integrales que garantizan la continuidad operativa de nuestros clientes.
+                        </p>
+                        <p class="text-secondary mb-0">
+                            Nos enfocamos en la excelencia, eficiencia y personalización, gestionando estratégicamente un portafolio completo de servicios que se adapta a las necesidades de diversos sectores.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Misión -->
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 bg-white border-top border-info border-4">
+                        <div class="card-body">
+                            <span class="badge text-bg-info text-dark mb-3 px-3 py-2">Propósito</span>
+                            <h4 class="fw-bold mb-3">Misión</h4>
+                            <p class="text-secondary mb-0">
+                                Brindar servicios integrados de mantenimiento, limpieza y saneamiento ambiental, guiados por la excelencia, la constancia y el trabajo en equipo. Nuestro propósito es preservar el medio ambiente, garantizar espacios saludables y contribuir al desarrollo sostenible junto a nuestros clientes y aliados estratégicos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visión -->
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 bg-white border-top border-dark border-4">
+                        <div class="card-body">
+                            <span class="badge text-bg-dark mb-3 px-3 py-2">Proyección</span>
+                            <h4 class="fw-bold mb-3">Visión</h4>
+                            <p class="text-secondary mb-0">
+                                Ser la empresa referente en servicios integrados de mantenimiento, limpieza y saneamiento ambiental, reconocida por su innovación, responsabilidad social y compromiso con la sostenibilidad.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. NUESTROS VALORES -->
+        <section class="my-5 py-4 px-4 bg-white rounded-4 shadow-sm">
+            <div class="text-center mb-4">
+                <span class="badge text-bg-info text-dark px-3 py-2 mb-2">Cultura Organizacional</span>
+                <h3 class="fw-bold mb-1">Nuestros Valores</h3>
+                <p class="text-secondary small">Los pilares que guían cada intervención de nuestro equipo</p>
+            </div>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-5 g-3 text-center">
+                <div class="col">
+                    <div class="p-3 rounded-3 bg-light h-100 border">
+                        <span class="badge text-bg-info text-dark rounded-pill mb-2">01</span>
+                        <h6 class="fw-bold mb-1">Trabajo en Equipo</h6>
+                        <small class="text-secondary">Coordinación y apoyo mutuo en cada proyecto.</small>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 rounded-3 bg-light h-100 border">
+                        <span class="badge text-bg-info text-dark rounded-pill mb-2">02</span>
+                        <h6 class="fw-bold mb-1">Responsabilidad</h6>
+                        <small class="text-secondary">Compromiso firme con la seguridad y los plazos.</small>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 rounded-3 bg-light h-100 border">
+                        <span class="badge text-bg-info text-dark rounded-pill mb-2">03</span>
+                        <h6 class="fw-bold mb-1">Constancia</h6>
+                        <small class="text-secondary">Perseverancia para mantener estándares altos.</small>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 rounded-3 bg-light h-100 border">
+                        <span class="badge text-bg-info text-dark rounded-pill mb-2">04</span>
+                        <h6 class="fw-bold mb-1">Excelencia</h6>
+                        <small class="text-secondary">Resultados impecables en cada detalle.</small>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 rounded-3 bg-light h-100 border">
+                        <span class="badge text-bg-info text-dark rounded-pill mb-2">05</span>
+                        <h6 class="fw-bold mb-1">Respeto</h6>
+                        <small class="text-secondary">Trato digno a nuestros clientes, equipo y entorno.</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. CÓMO FUNCIONA (3 PASOS) -->
+        <section class="my-5 py-4">
             <div class="text-center mb-5">
-                <span class="badge text-bg-info text-dark px-3 py-2 mb-2">Proceso Rápido</span>
-                <h2 class="fw-bold">¿Cómo funciona nuestro servicio?</h2>
-                <p class="text-secondary">Agenda tu limpieza en menos de 2 minutos sin complicaciones</p>
-            </div>
-
-            <div class="row g-4 text-center">
-                <div class="col-12 col-md-4">
-                    <div class="card h-100 border-0 shadow-sm p-4">
-                        <div class="mx-auto mb-3 bg-info text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center"
-                            style="width: 56px; height: 56px; font-size: 1.4rem;">
-                            1
-                        </div>
-                        <h3 class="h5 fw-bold">Cotiza en línea</h3>
-                        <p class="text-secondary mb-0">Elige el tipo de limpieza, el tamaño de tu espacio y obtén un
-                            estimado al instante.</p>
-                    </div>
-                </div>
-
-                <div class="col-12 col-md-4">
-                    <div class="card h-100 border-0 shadow-sm p-4">
-                        <div class="mx-auto mb-3 bg-info text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center"
-                            style="width: 56px; height: 56px; font-size: 1.4rem;">
-                            2
-                        </div>
-                        <h3 class="h5 fw-bold">Recibe al especialista</h3>
-                        <p class="text-secondary mb-0">Nuestro personal llega puntual en el horario elegido con todo el
-                            equipo necesario.</p>
-                    </div>
-                </div>
-
-                <div class="col-12 col-md-4">
-                    <div class="card h-100 border-0 shadow-sm p-4">
-                        <div class="mx-auto mb-3 bg-info text-dark fw-bold rounded-circle d-flex align-items-center justify-content-center"
-                            style="width: 56px; height: 56px; font-size: 1.4rem;">
-                            3
-                        </div>
-                        <h3 class="h5 fw-bold">Disfruta tu espacio</h3>
-                        <p class="text-secondary mb-0">Relájate en un ambiente fresco, desinfectado y ordenado con
-                            garantía total.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. POR QUÉ ELEGIRNOS + CIFRAS DE RESPALDO -->
-        <section class="bg-white py-5 border-top border-bottom">
-            <div class="container">
-                <div class="row align-items-center g-5">
-                    <div class="col-12 col-lg-6">
-                        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
-                            class="img-fluid rounded-4 shadow" alt="Cocina limpia y ordenada">
-                    </div>
-
-                    <div class="col-12 col-lg-6">
-                        <span class="badge text-bg-info text-dark px-3 py-2 mb-2">Nuestro Compromiso</span>
-                        <h2 class="fw-bold mb-3">Más que limpiar, cuidamos tu tranquilidad</h2>
-                        <p class="text-secondary mb-4">Sabemos lo importante que es abrir las puertas de tu hogar u
-                            oficina. Por eso cada integrante de nuestro equipo pasa por un estricto filtro de
-                            antecedentes y capacitación técnica.</p>
-
-                        <div class="row g-3 mb-4">
-                            <div class="col-6">
-                                <div class="p-3 bg-light rounded-3 border">
-                                    <div class="h3 fw-bold text-info mb-0">+1,200</div>
-                                    <small class="text-secondary fw-semibold">Servicios realizados</small>
-                                </div>
-                            </div>
-                            <div class="col-6">
-                                <div class="p-3 bg-light rounded-3 border">
-                                    <div class="h3 fw-bold text-info mb-0">99%</div>
-                                    <small class="text-secondary fw-semibold">Clientes satisfechos</small>
-                                </div>
-                            </div>
-                        </div>
-
-                        <a href="servicio.html" class="btn btn-dark fw-semibold px-4 py-2">Conocer todos los
-                            servicios</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. TESTIMONIOS DE CLIENTES -->
-        <section class="container my-5 py-3">
-            <div class="text-center mb-5">
-                <h2 class="fw-bold">Lo que dicen nuestros clientes</h2>
-                <p class="text-secondary">Experiencias reales de familias y empresas que confían en nosotros</p>
+                <h3 class="fw-bold">¿Cómo solicitar tu servicio?</h3>
+                <p class="text-secondary">Un proceso rápido, transparente y adaptado a tu sector</p>
             </div>
 
             <div class="row g-4">
                 <div class="col-12 col-md-4">
-                    <div class="card h-100 border-0 shadow-sm p-4">
-                        <div class="text-warning mb-2">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                        <p class="text-secondary fst-italic">"Dejaron mi departamento impecable después de una mudanza.
-                            Muy puntuales y cuidadosos con los muebles."</p>
-                        <div class="mt-auto pt-3 border-top">
-                            <strong class="d-block">Valeria Mendoza</strong>
-                            <small class="text-secondary">Limpieza Profunda</small>
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="card-body">
+                            <span class="badge text-bg-info fs-5 rounded-circle px-3 py-2 mb-3">1</span>
+                            <h5 class="fw-bold">Cotiza en línea</h5>
+                            <p class="text-secondary mb-0">Selecciona el tipo de servicio y las características de tu espacio para obtener un estimado al instante.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="col-12 col-md-4">
-                    <div class="card h-100 border-0 shadow-sm p-4">
-                        <div class="text-warning mb-2">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                        <p class="text-secondary fst-italic">"Contratamos el servicio semanal para nuestra oficina y el
-                            cambio se nota desde el primer día. Súper recomendados."</p>
-                        <div class="mt-auto pt-3 border-top">
-                            <strong class="d-block">Carlos Paredes</strong>
-                            <small class="text-secondary">Oficinas y Locales</small>
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="card-body">
+                            <span class="badge text-bg-info fs-5 rounded-circle px-3 py-2 mb-3">2</span>
+                            <h5 class="fw-bold">Coordinamos la visita</h5>
+                            <p class="text-secondary mb-0">Definimos el horario y plan de trabajo con nuestro personal capacitado y equipado.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="col-12 col-md-4">
-                    <div class="card h-100 border-0 shadow-sm p-4">
-                        <div class="text-warning mb-2">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                        <p class="text-secondary fst-italic">"Me encanta que traen sus propios productos ecológicos
-                            porque tengo mascotas en casa y no dejan olores fuertes."</p>
-                        <div class="mt-auto pt-3 border-top">
-                            <strong class="d-block">Andrea Salazar</strong>
-                            <small class="text-secondary">Limpieza Estándar</small>
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="card-body">
+                            <span class="badge text-bg-info fs-5 rounded-circle px-3 py-2 mb-3">3</span>
+                            <h5 class="fw-bold">Espacios impecables</h5>
+                            <p class="text-secondary mb-0">Garantizamos ambientes limpios, seguros y saludables con respaldo profesional.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 5. BANNER FINAL DE LLAMADO A LA ACCIÓN -->
-        <section class="container my-5">
-            <div class="bg-info bg-gradient rounded-4 p-4 p-md-5 text-center shadow-sm">
-                <h2 class="fw-bold text-dark mb-2">¿Listo para ver brillar tu hogar?</h2>
-                <p class="text-dark mb-4">Calcula tu presupuesto en segundos o escríbenos directamente.</p>
-                <div class="d-flex justify-content-center gap-3 flex-wrap">
-                    <button type="button" class="btn btn-dark btn-lg fw-bold px-4" data-bs-toggle="modal"
-                        data-bs-target="#modalCotizador">
-                        Calcular Cotización
-                    </button>
-                    <a href="contacto.html" class="btn btn-outline-dark btn-lg fw-semibold px-4">
-                        Contactar Asesor
-                    </a>
+        <!-- 5. CIFRAS DE CONFIANZA -->
+        <section class="bg-dark text-white rounded-4 p-4 p-md-5 my-5 shadow">
+            <div class="row text-center g-4">
+                <div class="col-6 col-md-3">
+                    <h2 class="display-6 fw-bold text-info mb-1">2020</h2>
+                    <p class="mb-0 text-light small">Año de fundación</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="display-6 fw-bold text-info mb-1">100%</h2>
+                    <p class="mb-0 text-light small">Personal capacitado</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="display-6 fw-bold text-info mb-1">3 Áreas</h2>
+                    <p class="mb-0 text-light small">Limpieza, Saneamiento e Infraestructura</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="display-6 fw-bold text-info mb-1">24h</h2>
+                    <p class="mb-0 text-light small">Respuesta ágil y personalizada</p>
                 </div>
             </div>
         </section>
+
     </main>
 
     <!-- MODAL DEL COTIZADOR -->
@@ -218,52 +230,48 @@
                         <div>
                             <span class="badge text-bg-info text-dark mb-3">Cotizador Online</span>
                             <h3 class="fw-bold mb-3">Calcula tu presupuesto al instante</h3>
-                            <p class="text-secondary">Selecciona el tipo de limpieza, la cantidad de habitaciones y si
-                                deseas incluir insumos profesionales.</p>
+                            <p class="text-secondary">Selecciona la línea de servicio, el tamaño del espacio o proyecto y si deseas incluir insumos profesionales.</p>
                         </div>
 
                         <div class="bg-secondary bg-opacity-25 rounded-3 p-4 mt-4 border border-secondary">
-                            <small class="text-uppercase text-info fw-bold">Estimado aproximado</small>
+                            <small class="text-uppercase text-info fw-bold">Estimado referencial</small>
                             <div class="display-4 fw-bold my-1" id="precioEstimado">S/ 110</div>
-                            <small class="text-light d-block">Incluye garantía de satisfacción y personal
-                                verificado.</small>
+                            <small class="text-light d-block">Incluye personal capacitado y productos certificados.</small>
                         </div>
                     </div>
 
                     <div class="col-lg-7 bg-white p-4 p-md-5">
                         <div class="d-flex justify-content-between align-items-center mb-4">
-                            <h4 class="fw-bold mb-0">Completa los datos de tu espacio</h4>
-                            <button type="button" class="btn-close" data-bs-dismiss="modal"
-                                aria-label="Cerrar"></button>
+                            <h4 class="fw-bold mb-0">Completa los datos de tu requerimiento</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
                         </div>
 
-                        <form class="row g-3"
-                            onsubmit="event.preventDefault(); bootstrap.Modal.getInstance(document.getElementById('modalCotizador')).hide(); new bootstrap.Modal(document.getElementById('cotizacionModal')).show(); this.reset(); calcularCotizacion();">
+                        <form id="formCotizador" class="row g-3" onsubmit="enviarCotizacionWhatsApp(event)">
                             <div class="col-md-6">
-                                <label class="form-label fw-semibold">Tipo de servicio</label>
+                                <label class="form-label fw-semibold">Línea de servicio</label>
                                 <select id="tipoServicio" class="form-select" onchange="calcularCotizacion()">
-                                    <option value="80" selected>Limpieza Estándar (Base S/ 80)</option>
-                                    <option value="150">Limpieza Profunda (Base S/ 150)</option>
-                                    <option value="120">Oficinas y Locales (Base S/ 120)</option>
+                                    <option value="80" selected>Limpieza Integral Hogar / Oficina (Base S/ 80)</option>
+                                    <option value="150">Limpieza Profunda / Fin de Obra (Base S/ 150)</option>
+                                    <option value="130">Saneamiento Ambiental / Cisternas (Base S/ 130)</option>
+                                    <option value="180">Facilities Management / Infraestructura (Base S/ 180)</option>
                                 </select>
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label fw-semibold">Habitaciones / Ambientes</label>
+                                <label class="form-label fw-semibold">Dimensión / Sector</label>
                                 <select id="cantidadAmbientes" class="form-select" onchange="calcularCotizacion()">
                                     <option value="0">1 Ambiente / Mini-depa</option>
-                                    <option value="30" selected>2 a 3 Habitaciones (+S/ 30)</option>
-                                    <option value="60">4 a 5 Habitaciones (+S/ 60)</option>
-                                    <option value="100">Casa grande / Local (+S/ 100)</option>
+                                    <option value="30" selected>2 a 3 Ambientes / Oficina chica (+S/ 30)</option>
+                                    <option value="70">4 a 5 Ambientes / Local comercial (+S/ 70)</option>
+                                    <option value="150">Planta Industrial / Campamento / Institución (+S/ 150)</option>
                                 </select>
                             </div>
 
                             <div class="col-12">
                                 <div class="form-check form-switch">
-                                    <input class="form-check-input" type="checkbox" id="incluirInsumos"
-                                        onchange="calcularCotizacion()">
+                                    <input class="form-check-input" type="checkbox" id="incluirInsumos" onchange="calcularCotizacion()">
                                     <label class="form-check-label" for="incluirInsumos">
-                                        Incluir kit completo de productos y equipos de limpieza (+S/ 25)
+                                        Incluir kit completo de insumos certificados y equipos (+S/ 25)
                                     </label>
                                 </div>
                             </div>
@@ -271,54 +279,35 @@
                             <hr class="my-3">
 
                             <div class="col-md-6">
-                                <label class="form-label fw-semibold">Tu Nombre</label>
-                                <input type="text" class="form-control" placeholder="Ej. María Gómez" required>
+                                <label class="form-label fw-semibold">Tu Nombre o Empresa</label>
+                                <input type="text" id="cotizaNombre" class="form-control" placeholder="Ej. María Gómez / Empresa SAC" required>
                             </div>
 
                             <div class="col-md-6">
                                 <label class="form-label fw-semibold">WhatsApp / Teléfono</label>
-                                <input type="tel" class="form-control" placeholder="Ej. 987 654 321" required>
+                                <input type="tel" id="cotizaTelefono" class="form-control" placeholder="Ej. 987 654 321" required>
                             </div>
 
                             <div class="col-md-6">
                                 <label class="form-label fw-semibold">Fecha preferida</label>
-                                <input type="date" class="form-control" required>
+                                <input type="date" id="cotizaFecha" class="form-control" required>
                             </div>
 
                             <div class="col-md-6">
                                 <label class="form-label fw-semibold">Turno</label>
-                                <select class="form-select">
-                                    <option>Mañana (8:00 AM - 12:00 PM)</option>
-                                    <option>Tarde (2:00 PM - 6:00 PM)</option>
+                                <select id="cotizaTurno" class="form-select">
+                                    <option value="Mañana (8:00 AM - 12:00 PM)">Mañana (8:00 AM - 12:00 PM)</option>
+                                    <option value="Tarde (2:00 PM - 6:00 PM)">Tarde (2:00 PM - 6:00 PM)</option>
                                 </select>
                             </div>
 
                             <div class="col-12 mt-4">
-                                <button type="submit" class="btn btn-info btn-lg fw-bold text-dark w-100 shadow-sm">
-                                    Solicitar esta Cotización
+                                <button type="submit" class="btn btn-success btn-lg fw-bold w-100 shadow-sm">
+                                    Enviar Cotización por WhatsApp
                                 </button>
                             </div>
                         </form>
                     </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL DE CONFIRMACIÓN -->
-    <div class="modal fade" id="cotizacionModal" tabindex="-1" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content border-0 shadow">
-                <div class="modal-header bg-info text-dark">
-                    <h5 class="modal-title fw-bold">¡Solicitud Enviada!</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
-                </div>
-                <div class="modal-body">
-                    Hemos recibido tus datos correctamente. Un asesor de <strong>Máxima Limpieza</strong> te enviará tu
-                    cotización por WhatsApp o llamada en breve.
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Aceptar</button>
                 </div>
             </div>
         </div>
@@ -329,7 +318,7 @@
         <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
             <div>
                 <h5 class="mb-1 fw-bold text-info">Máxima Limpieza</h5>
-                <small class="text-secondary">Limpieza profesional de casas y departamentos.</small>
+                <small class="text-secondary">Protegemos lo que más quieres • Desde 2020.</small>
             </div>
             <div class="text-md-end">
                 <small class="d-block">Lunes a Sábado: 7:00 AM - 7:00 PM</small>
@@ -340,12 +329,68 @@
 
     <script src="bootstrap-5.3.9-dist/js/bootstrap.min.js"></script>
     <script>
+        
+        const TELEFONO_WHATSAPP = "51975755706";
+
         function calcularCotizacion() {
             const base = parseInt(document.getElementById('tipoServicio').value);
             const extraAmbientes = parseInt(document.getElementById('cantidadAmbientes').value);
             const insumos = document.getElementById('incluirInsumos').checked ? 25 : 0;
             const total = base + extraAmbientes + insumos;
             document.getElementById('precioEstimado').textContent = 'S/ ' + total;
+        }
+
+
+        function enviarContactoWhatsApp(event) {
+            event.preventDefault();
+            const nombre = document.getElementById('contactoNombre').value;
+            const telefono = document.getElementById('contactoTelefono').value;
+            const correo = document.getElementById('contactoCorreo').value;
+            const motivo = document.getElementById('contactoMotivo').value;
+            const mensaje = document.getElementById('contactoMensaje').value;
+
+            const texto = `Hola *Máxima Limpieza*, me comunico desde su web:\n\n` +
+                          `👤 *Nombre:* ${nombre}\n` +
+                          `📱 *Teléfono:* ${telefono}\n` +
+                          `📧 *Correo:* ${correo}\n` +
+                          `📌 *Motivo:* ${motivo}\n` +
+                          `💬 *Mensaje:* ${mensaje}`;
+
+            const url = `https://wa.me/${TELEFONO_WHATSAPP}?text=${encodeURIComponent(texto)}`;
+            window.open(url, '_blank');
+            event.target.reset();
+        }
+
+        function enviarCotizacionWhatsApp(event) {
+            event.preventDefault();
+            const selectServicio = document.getElementById('tipoServicio');
+            const servicioTexto = selectServicio.options[selectServicio.selectedIndex].text;
+            const selectAmbientes = document.getElementById('cantidadAmbientes');
+            const ambientesTexto = selectAmbientes.options[selectAmbientes.selectedIndex].text;
+            const insumos = document.getElementById('incluirInsumos').checked ? "Sí (+S/ 25)" : "No (uso mis insumos)";
+            const estimado = document.getElementById('precioEstimado').textContent;
+
+            const nombre = document.getElementById('cotizaNombre').value;
+            const telefono = document.getElementById('cotizaTelefono').value;
+            const fecha = document.getElementById('cotizaFecha').value;
+            const turno = document.getElementById('cotizaTurno').value;
+
+            const texto = `Hola *Máxima Limpieza*, deseo solicitar esta cotización:\n\n` +
+                          `🧹 *Servicio:* ${servicioTexto}\n` +
+                          `🏢 *Espacio/Sector:* ${ambientesTexto}\n` +
+                          `🧴 *Kit de insumos:* ${insumos}\n` +
+                          `💰 *Estimado calculado:* ${estimado}\n\n` +
+                          `👤 *Cliente:* ${nombre}\n` +
+                          `📱 *Teléfono:* ${telefono}\n` +
+                          `📅 *Fecha:* ${fecha}\n` +
+                          `⏰ *Turno:* ${turno}`;
+
+            const url = `https://wa.me/${TELEFONO_WHATSAPP}?text=${encodeURIComponent(texto)}`;
+            window.open(url, '_blank');
+
+            bootstrap.Modal.getInstance(document.getElementById('modalCotizador')).hide();
+            event.target.reset();
+            calcularCotizacion();
         }
     </script>
 </body>

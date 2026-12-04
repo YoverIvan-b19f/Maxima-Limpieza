@@ -26,7 +26,6 @@
                     <a class="nav-link badge text-bg-secondary fs-6 px-3 py-2" href="servicio.html">Servicios</a>
                 </li>
                 <li class="nav-item">
-                    <!-- Página activa resaltada -->
                     <a class="nav-link badge text-bg-dark fs-6 px-3 py-2" href="contacto.html">Contacto</a>
                 </li>
                 <li class="nav-item">
@@ -52,7 +51,7 @@
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item px-0">
                             <strong class="d-block text-dark">Teléfono y WhatsApp:</strong>
-                            <span class="text-secondary">+51 987 654 321</span>
+                            <span class="text-secondary">+51 975 755 706</span>
                         </li>
                         <li class="list-group-item px-0">
                             <strong class="d-block text-dark">Correo Electrónico:</strong>
@@ -102,42 +101,42 @@
             <!-- Columna derecha: Formulario de Mensaje -->
             <div class="col-12 col-lg-7">
                 <div class="card border-0 shadow-sm p-4 p-md-5 h-100">
-                    <h4 class="fw-bold mb-2">Envíanos un mensaje</h4>
-                    <p class="text-secondary mb-4">Te responderemos en menos de 15 minutos dentro de nuestro horario de atención.</p>
+                    <h4 class="fw-bold mb-2">Envíanos un mensaje por WhatsApp</h4>
+                    <p class="text-secondary mb-4">Completa los datos y se abrirá tu WhatsApp con el mensaje listo para enviarnos.</p>
 
-                    <form class="row g-3" onsubmit="event.preventDefault(); new bootstrap.Modal(document.getElementById('mensajeModal')).show(); this.reset();">
+                    <form id="formContacto" class="row g-3" onsubmit="enviarContactoWhatsApp(event)">
                         <div class="col-md-6">
                             <label class="form-label fw-semibold">Nombre completo</label>
-                            <input type="text" class="form-control" placeholder="Tu nombre" required>
+                            <input type="text" id="contactoNombre" class="form-control" placeholder="Tu nombre" required>
                         </div>
 
                         <div class="col-md-6">
                             <label class="form-label fw-semibold">Teléfono / WhatsApp</label>
-                            <input type="tel" class="form-control" placeholder="999 888 777" required>
+                            <input type="tel" id="contactoTelefono" class="form-control" placeholder="999 888 777" required>
                         </div>
 
                         <div class="col-md-6">
                             <label class="form-label fw-semibold">Correo electrónico</label>
-                            <input type="email" class="form-control" placeholder="correo@ejemplo.com" required>
+                            <input type="email" id="contactoCorreo" class="form-control" placeholder="correo@ejemplo.com" required>
                         </div>
 
                         <div class="col-md-6">
                             <label class="form-label fw-semibold">Motivo de consulta</label>
-                            <select class="form-select">
-                                <option selected>Consulta general</option>
-                                <option>Cotización para empresa / oficina</option>
-                                <option>Reprogramar una visita</option>
-                                <option>Trabaja con nosotros</option>
+                            <select id="contactoMotivo" class="form-select">
+                                <option value="Consulta general" selected>Consulta general</option>
+                                <option value="Cotización para empresa / oficina">Cotización para empresa / oficina</option>
+                                <option value="Reprogramar una visita">Reprogramar una visita</option>
+                                <option value="Trabaja con nosotros">Trabaja con nosotros</option>
                             </select>
                         </div>
 
                         <div class="col-12">
                             <label class="form-label fw-semibold">Mensaje</label>
-                            <textarea class="form-control" rows="4" placeholder="Cuéntanos qué necesitas..." required></textarea>
+                            <textarea id="contactoMensaje" class="form-control" rows="4" placeholder="Cuéntanos qué necesitas..." required></textarea>
                         </div>
 
                         <div class="col-12 mt-4">
-                            <button type="submit" class="btn btn-info btn-lg fw-bold text-dark px-5">Enviar Mensaje</button>
+                            <button type="submit" class="btn btn-success btn-lg fw-bold px-5 shadow-sm">Enviar por WhatsApp</button>
                         </div>
                     </form>
                 </div>
@@ -145,24 +144,6 @@
         </div>
 
     </main>
-
-    <!-- MODAL DE CONFIRMACIÓN DE MENSAJE -->
-    <div class="modal fade" id="mensajeModal" tabindex="-1" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content border-0 shadow">
-                <div class="modal-header bg-info text-dark">
-                    <h5 class="modal-title fw-bold">¡Mensaje Recibido!</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
-                </div>
-                <div class="modal-body">
-                    Gracias por escribir a <strong>Máxima Limpieza</strong>. Uno de nuestros asesores se pondrá en contacto contigo muy pronto.
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Entendido</button>
-                </div>
-            </div>
-        </div>
-    </div>
 
     <!-- MODAL DEL COTIZADOR -->
     <div class="modal fade" id="modalCotizador" tabindex="-1" aria-hidden="true">
@@ -173,39 +154,40 @@
                         <div>
                             <span class="badge text-bg-info text-dark mb-3">Cotizador Online</span>
                             <h3 class="fw-bold mb-3">Calcula tu presupuesto al instante</h3>
-                            <p class="text-secondary">Selecciona el tipo de limpieza, la cantidad de habitaciones y si deseas incluir insumos profesionales.</p>
+                            <p class="text-secondary">Selecciona la línea de servicio, el tamaño del espacio o proyecto y si deseas incluir insumos profesionales.</p>
                         </div>
 
                         <div class="bg-secondary bg-opacity-25 rounded-3 p-4 mt-4 border border-secondary">
-                            <small class="text-uppercase text-info fw-bold">Estimado aproximado</small>
+                            <small class="text-uppercase text-info fw-bold">Estimado referencial</small>
                             <div class="display-4 fw-bold my-1" id="precioEstimado">S/ 110</div>
-                            <small class="text-light d-block">Incluye garantía de satisfacción y personal verificado.</small>
+                            <small class="text-light d-block">Incluye personal capacitado y productos certificados.</small>
                         </div>
                     </div>
 
                     <div class="col-lg-7 bg-white p-4 p-md-5">
                         <div class="d-flex justify-content-between align-items-center mb-4">
-                            <h4 class="fw-bold mb-0">Completa los datos de tu espacio</h4>
+                            <h4 class="fw-bold mb-0">Completa los datos de tu requerimiento</h4>
                             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
                         </div>
 
-                        <form class="row g-3" onsubmit="event.preventDefault(); bootstrap.Modal.getInstance(document.getElementById('modalCotizador')).hide(); new bootstrap.Modal(document.getElementById('cotizacionModal')).show(); this.reset(); calcularCotizacion();">
+                        <form id="formCotizador" class="row g-3" onsubmit="enviarCotizacionWhatsApp(event)">
                             <div class="col-md-6">
-                                <label class="form-label fw-semibold">Tipo de servicio</label>
+                                <label class="form-label fw-semibold">Línea de servicio</label>
                                 <select id="tipoServicio" class="form-select" onchange="calcularCotizacion()">
-                                    <option value="80" selected>Limpieza Estándar (Base S/ 80)</option>
-                                    <option value="150">Limpieza Profunda (Base S/ 150)</option>
-                                    <option value="120">Oficinas y Locales (Base S/ 120)</option>
+                                    <option value="80" selected>Limpieza Integral Hogar / Oficina (Base S/ 80)</option>
+                                    <option value="150">Limpieza Profunda / Fin de Obra (Base S/ 150)</option>
+                                    <option value="130">Saneamiento Ambiental / Cisternas (Base S/ 130)</option>
+                                    <option value="180">Facilities Management / Infraestructura (Base S/ 180)</option>
                                 </select>
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label fw-semibold">Habitaciones / Ambientes</label>
+                                <label class="form-label fw-semibold">Dimensión / Sector</label>
                                 <select id="cantidadAmbientes" class="form-select" onchange="calcularCotizacion()">
                                     <option value="0">1 Ambiente / Mini-depa</option>
-                                    <option value="30" selected>2 a 3 Habitaciones (+S/ 30)</option>
-                                    <option value="60">4 a 5 Habitaciones (+S/ 60)</option>
-                                    <option value="100">Casa grande / Local (+S/ 100)</option>
+                                    <option value="30" selected>2 a 3 Ambientes / Oficina chica (+S/ 30)</option>
+                                    <option value="70">4 a 5 Ambientes / Local comercial (+S/ 70)</option>
+                                    <option value="150">Planta Industrial / Campamento / Institución (+S/ 150)</option>
                                 </select>
                             </div>
 
@@ -213,7 +195,7 @@
                                 <div class="form-check form-switch">
                                     <input class="form-check-input" type="checkbox" id="incluirInsumos" onchange="calcularCotizacion()">
                                     <label class="form-check-label" for="incluirInsumos">
-                                        Incluir kit completo de productos y equipos de limpieza (+S/ 25)
+                                        Incluir kit completo de insumos certificados y equipos (+S/ 25)
                                     </label>
                                 </div>
                             </div>
@@ -221,53 +203,35 @@
                             <hr class="my-3">
 
                             <div class="col-md-6">
-                                <label class="form-label fw-semibold">Tu Nombre</label>
-                                <input type="text" class="form-control" placeholder="Ej. María Gómez" required>
+                                <label class="form-label fw-semibold">Tu Nombre o Empresa</label>
+                                <input type="text" id="cotizaNombre" class="form-control" placeholder="Ej. María Gómez / Empresa SAC" required>
                             </div>
 
                             <div class="col-md-6">
                                 <label class="form-label fw-semibold">WhatsApp / Teléfono</label>
-                                <input type="tel" class="form-control" placeholder="Ej. 987 654 321" required>
+                                <input type="tel" id="cotizaTelefono" class="form-control" placeholder="Ej. 987 654 321" required>
                             </div>
 
                             <div class="col-md-6">
                                 <label class="form-label fw-semibold">Fecha preferida</label>
-                                <input type="date" class="form-control" required>
+                                <input type="date" id="cotizaFecha" class="form-control" required>
                             </div>
 
                             <div class="col-md-6">
                                 <label class="form-label fw-semibold">Turno</label>
-                                <select class="form-select">
-                                    <option>Mañana (8:00 AM - 12:00 PM)</option>
-                                    <option>Tarde (2:00 PM - 6:00 PM)</option>
+                                <select id="cotizaTurno" class="form-select">
+                                    <option value="Mañana (8:00 AM - 12:00 PM)">Mañana (8:00 AM - 12:00 PM)</option>
+                                    <option value="Tarde (2:00 PM - 6:00 PM)">Tarde (2:00 PM - 6:00 PM)</option>
                                 </select>
                             </div>
 
                             <div class="col-12 mt-4">
-                                <button type="submit" class="btn btn-info btn-lg fw-bold text-dark w-100 shadow-sm">
-                                    Solicitar esta Cotización
+                                <button type="submit" class="btn btn-success btn-lg fw-bold w-100 shadow-sm">
+                                    Enviar Cotización por WhatsApp
                                 </button>
                             </div>
                         </form>
                     </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL DE CONFIRMACIÓN DE COTIZACIÓN -->
-    <div class="modal fade" id="cotizacionModal" tabindex="-1" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content border-0 shadow">
-                <div class="modal-header bg-info text-dark">
-                    <h5 class="modal-title fw-bold">¡Solicitud Enviada!</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
-                </div>
-                <div class="modal-body">
-                    Hemos recibido tus datos correctamente. Un asesor de <strong>Máxima Limpieza</strong> te enviará tu cotización por WhatsApp o llamada en breve.
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Aceptar</button>
                 </div>
             </div>
         </div>
@@ -289,12 +253,67 @@
 
     <script src="bootstrap-5.3.9-dist/js/bootstrap.min.js"></script>
     <script>
+       
+        const TELEFONO_WHATSAPP = "51975755706";
+
         function calcularCotizacion() {
             const base = parseInt(document.getElementById('tipoServicio').value);
             const extraAmbientes = parseInt(document.getElementById('cantidadAmbientes').value);
             const insumos = document.getElementById('incluirInsumos').checked ? 25 : 0;
             const total = base + extraAmbientes + insumos;
             document.getElementById('precioEstimado').textContent = 'S/ ' + total;
+        }
+
+        function enviarContactoWhatsApp(event) {
+            event.preventDefault();
+            const nombre = document.getElementById('contactoNombre').value;
+            const telefono = document.getElementById('contactoTelefono').value;
+            const correo = document.getElementById('contactoCorreo').value;
+            const motivo = document.getElementById('contactoMotivo').value;
+            const mensaje = document.getElementById('contactoMensaje').value;
+
+            const texto = `Hola *Máxima Limpieza*, me comunico desde su web:\n\n` +
+                          `👤 *Nombre:* ${nombre}\n` +
+                          `📱 *Teléfono:* ${telefono}\n` +
+                          `📧 *Correo:* ${correo}\n` +
+                          `📌 *Motivo:* ${motivo}\n` +
+                          `💬 *Mensaje:* ${mensaje}`;
+
+            const url = `https://wa.me/${TELEFONO_WHATSAPP}?text=${encodeURIComponent(texto)}`;
+            window.open(url, '_blank');
+            event.target.reset();
+        }
+
+        function enviarCotizacionWhatsApp(event) {
+            event.preventDefault();
+            const selectServicio = document.getElementById('tipoServicio');
+            const servicioTexto = selectServicio.options[selectServicio.selectedIndex].text;
+            const selectAmbientes = document.getElementById('cantidadAmbientes');
+            const ambientesTexto = selectAmbientes.options[selectAmbientes.selectedIndex].text;
+            const insumos = document.getElementById('incluirInsumos').checked ? "Sí (+S/ 25)" : "No (uso mis insumos)";
+            const estimado = document.getElementById('precioEstimado').textContent;
+
+            const nombre = document.getElementById('cotizaNombre').value;
+            const telefono = document.getElementById('cotizaTelefono').value;
+            const fecha = document.getElementById('cotizaFecha').value;
+            const turno = document.getElementById('cotizaTurno').value;
+
+            const texto = `Hola *Máxima Limpieza*, deseo solicitar esta cotización:\n\n` +
+                          `🧹 *Servicio:* ${servicioTexto}\n` +
+                          `🏢 *Espacio/Sector:* ${ambientesTexto}\n` +
+                          `🧴 *Kit de insumos:* ${insumos}\n` +
+                          `💰 *Estimado calculado:* ${estimado}\n\n` +
+                          `👤 *Cliente:* ${nombre}\n` +
+                          `📱 *Teléfono:* ${telefono}\n` +
+                          `📅 *Fecha:* ${fecha}\n` +
+                          `⏰ *Turno:* ${turno}`;
+
+            const url = `https://wa.me/${TELEFONO_WHATSAPP}?text=${encodeURIComponent(texto)}`;
+            window.open(url, '_blank');
+
+            bootstrap.Modal.getInstance(document.getElementById('modalCotizador')).hide();
+            event.target.reset();
+            calcularCotizacion();
         }
     </script>
 </body>
